@@ -1,2 +1,3 @@
 ### Leaders
-* [Quinn Turner](mailto:quinn.turner@owasp.org)
+
+* [Quinn Turner](mailto:quinn.turner@owasp.org) ([@quinnturner](https://github.com/quinnturner))
