@@ -9,7 +9,7 @@ level: 2
 license:
   - MIT
 name: OWASP-js
-pitch: Standardized, type-safe OWASP security logging vocabulary and security utilities for Node.js and TypeScript.
+pitch: Follow OWASP's application security best practices for Node.js applications.
 repositories:
   - name: owasp-js
     url: https://github.com/quinnturner/owasp-js

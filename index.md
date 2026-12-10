@@ -4,7 +4,7 @@ title: OWASP-js
 tags: owasp, logging, nodejs, javascript, typescript, security
 level: 2
 type: code
-pitch: Standardized, type-safe OWASP security logging vocabulary and security utilities for Node.js and TypeScript.
+pitch: Follow OWASP's application security best practices for Node.js applications.
 ---
 
 [![npm version](https://img.shields.io/npm/v/owasp.svg)](https://www.npmjs.com/package/owasp)
