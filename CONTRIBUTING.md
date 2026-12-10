@@ -1,10 +1,15 @@
 # Contributing Guidelines
 
-Thank you for your interest in contributing to an OWASP project. We welcome all contributions and appreciate your efforts to improve our projects.
+Thank you for your interest in contributing to OWASP-js. We welcome all contributions and appreciate your efforts to improve the project.
+
+## Where to contribute
+
+- **Code, tests, documentation, bug reports** for the `owasp` package: [quinnturner/owasp-js](https://github.com/quinnturner/owasp-js).
+- **Project page content, links and metadata**: this repository, [OWASP/www-project-owasp-js](https://github.com/OWASP/www-project-owasp-js).
+
+If you are unsure where something belongs, open an issue in the implementation repository and ask.
 
 ## Getting Started
-
-To get started with contributing to any OWASP project, please follow these steps:
 
 1. [Join](http://owasp.org/slack/invite) the [OWASP Slack workspace](https://owasp.slack.com) to connect with the OWASP community and get help with any questions you may have.
 

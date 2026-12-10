@@ -1,0 +1,32 @@
+audience:
+  - builder
+  - defender
+leaders:
+  - name: Quinn Turner
+    email: quinn.turner@owasp.org
+    github: quinnturner
+level: 2
+license:
+  - MIT
+name: OWASP-js
+pitch: Standardized, type-safe OWASP security logging vocabulary and security utilities for Node.js and TypeScript.
+repositories:
+  - name: owasp-js
+    url: https://github.com/quinnturner/owasp-js
+    description: TypeScript security utilities following OWASP best practices
+  - name: www-project-owasp-js
+    url: https://github.com/OWASP/www-project-owasp-js
+    description: OWASP-js project website
+tags:
+  - logging
+  - nodejs
+  - typescript
+  - application security
+type: code
+website: https://owasp.org/projects/owasp-js
+documentation:
+  - https://github.com/quinnturner/owasp-js#readme
+  - https://github.com/quinnturner/owasp-js/blob/main/docs/vocab-monitoring.md
+downloads:
+  - https://www.npmjs.com/package/owasp
+  - https://github.com/quinnturner/owasp-js/releases
