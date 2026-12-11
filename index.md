@@ -47,7 +47,7 @@ The package works with any logger. See the [README](https://github.com/quinnturn
 
 ## Monitoring
 
-Logging events is only useful when they drive alerts. The [monitoring guide](https://github.com/quinnturner/owasp-js/blob/main/docs/vocab-monitoring.md) contains example queries and alerts for Datadog and Kibana.
+Logging events is only useful when they drive alerts. The [monitoring guide](https://github.com/quinnturner/owasp-js/blob/main/docs/vocab-monitoring.md) contains validated queries and alert guidance for Datadog, Elastic, Splunk, Sentry Logs, New Relic, OpenTelemetry, Grafana Loki, and Sigma.
 
 ## Roadmap
 
