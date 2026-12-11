@@ -13,7 +13,7 @@ pitch: Follow OWASP's application security best practices for Node.js applicatio
 repositories:
   - name: owasp-js
     url: https://github.com/quinnturner/owasp-js
-    description: TypeScript security utilities following OWASP best practices
+    description: Typed security events for Node.js and TypeScript from the OWASP logging vocabulary
   - name: www-project-owasp-js
     url: https://github.com/OWASP/www-project-owasp-js
     description: OWASP-js project website

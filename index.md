@@ -12,16 +12,20 @@ pitch: Follow OWASP's application security best practices for Node.js applicatio
 [![License](https://img.shields.io/github/license/quinnturner/owasp-js.svg)](https://github.com/quinnturner/owasp-js/blob/main/LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/quinnturner/owasp-js.svg?style=social)](https://github.com/quinnturner/owasp-js/stargazers)
 
-OWASP-js brings [OWASP's Application Logging Vocabulary](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Vocabulary_Cheat_Sheet.html) to the JavaScript ecosystem as a type-safe package. It also provides small DOM helpers that apply OWASP guidance by default.
+OWASP-js brings [OWASP's Application Logging Vocabulary](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Vocabulary_Cheat_Sheet.html) to the JavaScript ecosystem as a type-safe package, with the cheat sheet's levels and logger integration built in.
 
 ## Why
 
 Logging is often inconsistent across teams: every developer picks their own event names, levels and fields, which makes monitoring and alerting unreliable. OWASP's logging vocabulary solves the naming problem; OWASP-js makes it practical to use in TypeScript without looking up the cheat sheet or risking typos.
 
+It also fixes the part the vocabulary alone cannot: values are encoded so a user ID containing a comma or newline cannot break the event format or forge a log line.
+
 ## What you get
 
-- **`owasp/vocab`** — the OWASP logging vocabulary as typed functions, covering authentication, authorization, session management, input validation, malicious behavior, privilege changes, file uploads and MCP events.
-- **`owasp/dom`** — DOM helpers such as `openPopup`, which applies `noopener` and `noreferrer` correctly.
+- **`owasp/vocab`** — 57 typed events covering authentication, authorization, session management, input validation, malicious behavior, privilege changes, file uploads, MCP events and system events.
+- **Levels in code** — `EVENT_LEVELS` and `levelOf` expose the cheat sheet's `INFO` / `WARN` / `CRITICAL` level for every event.
+- **Logger adapter** — `createSecurityLogger` picks the right method for pino, console, or any logger via a small writer callback.
+- **Injection-safe values** — commas, percent signs, newlines and control characters are percent-encoded before they enter the event string.
 
 ## Getting started
 
@@ -30,16 +34,16 @@ npm install owasp
 ```
 
 ```ts
-import { authn_login_fail, authn_login_success } from "owasp/vocab";
-import { openPopup } from "owasp/dom";
+import pino from "pino";
+import { authn_login_fail, authn_login_success, createSecurityLogger } from "owasp/vocab";
 
-logger.warn({ event: authn_login_fail(userId) }, "Login failed");
-logger.info({ event: authn_login_success(userId) }, "Login succeeded");
+const security = createSecurityLogger(pino());
 
-openPopup("https://example.com", "example");
+security.emit(authn_login_fail(userId), { requestId }, "Login failed");
+security.emit(authn_login_success(userId), { requestId }, "Login succeeded");
 ```
 
-The package works with any logger. See the [README](https://github.com/quinnturner/owasp-js#readme) for a full Express and Pino example.
+The package works with any logger. See the [README](https://github.com/quinnturner/owasp-js#readme) for a full Express and pino example.
 
 ## Monitoring
 
@@ -48,7 +52,8 @@ Logging events is only useful when they drive alerts. The [monitoring guide](htt
 ## Roadmap
 
 - ✅ Implement the full OWASP logging vocabulary
-- ✅ Add DOM security utilities
+- ✅ Add levels, injection-safe values and a logger adapter
+- 🚧 Keep the vocabulary current with the OWASP cheat sheet
 
 ## Get involved
 
