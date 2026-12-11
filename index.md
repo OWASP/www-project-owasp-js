@@ -24,7 +24,7 @@ It also fixes the part the vocabulary alone cannot: values are encoded so a user
 
 - **`owasp/vocab`** — 57 typed events covering authentication, authorization, session management, input validation, malicious behavior, privilege changes, file uploads, MCP events and system events.
 - **Levels in code** — `EVENT_LEVELS` and `levelOf` expose the cheat sheet's `INFO` / `WARN` / `CRITICAL` level for every event.
-- **Logger adapter** — `createSecurityLogger` picks the right method for pino, console, or any logger via a small writer callback.
+- **Logger adapter** — `createSecurityLogger` picks the right method for pino, bunyan, winston, log4js, or any logger via a small writer callback.
 - **Injection-safe values** — commas, percent signs, newlines and control characters are percent-encoded before they enter the event string.
 
 ## Getting started
