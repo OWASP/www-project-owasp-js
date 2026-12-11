@@ -7,6 +7,9 @@ type: code
 pitch: Follow OWASP's application security best practices for Node.js applications.
 ---
 
+> **Legacy source:** The live OWASP-js project page is maintained in OWASP Nest at
+> <https://owasp.org/projects/owasp-js>. This Jekyll source is retained for historical reference.
+
 [![npm version](https://img.shields.io/npm/v/owasp.svg)](https://www.npmjs.com/package/owasp)
 [![GitHub release](https://img.shields.io/github/v/release/quinnturner/owasp-js.svg)](https://github.com/quinnturner/owasp-js/releases)
 [![License](https://img.shields.io/github/license/quinnturner/owasp-js.svg)](https://github.com/quinnturner/owasp-js/blob/main/LICENSE)
